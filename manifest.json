@@ -1,0 +1,20 @@
+{
+  "name": "codex-context-engine-v0.1.0",
+  "type": "hermes-context-engine-patch-bundle",
+  "base_commit": "271a9d8ec6ada347375921a7995001b35ad89954",
+  "prepared_commit": "a053213fe0d0107db97cf624c2004e12bfa26518",
+  "changed_files": [
+    "agent/agent_init.py",
+    "agent/codex_style_compaction.py",
+    "agent/context_compressor.py",
+    "hermes_cli/config.py",
+    "hermes_cli/plugins_cmd.py",
+    "tests/agent/test_codex_style_compaction.py"
+  ],
+  "verification": {
+    "focused_tests": "4/4 passed",
+    "py_compile": "passed",
+    "config_smoke": "passed",
+    "full_pytest": "blocked: pytest module unavailable in local Windows environment"
+  }
+}
